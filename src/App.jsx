@@ -10,14 +10,15 @@ const wedding = {
     {
       name: 'Wedding',
       date: '29th January 2027',
-      venue: 'Prathamesh Resort',
+      venue: 'Pune, Maharashtra',
       image: '/images/wedding-ceremony.png',
       imageAlt: 'Illustration of the couple in their wedding attire'
     },
     {
       name: 'Reception',
       date: '31st January 2027',
-      venue: 'Chowdhary Farms',
+      venue: 'Chowdhary Farms, Umred Road, Nagpur',
+      address: 'Near Outer Ring Road, Umred Rd, Vihirgaon, Maharashtra 440034',
       image: '/images/reception.png',
       imageAlt: 'Illustration of the couple in their reception attire',
       mapSearch: 'Choudhary Farms Celebration Lawn & Hall, Near Outer Ring Road, Umred Rd, Vihirgaon, Maharashtra 440034'
@@ -187,6 +188,7 @@ export default function App() {
             <article className="venue-card">
               <span className="venue-type">VENUE</span>
               <h3>{reception.venue}</h3>
+              <p className="venue-address">{reception.address}</p>
             </article>
           </div>
           <div className="reception-map">
